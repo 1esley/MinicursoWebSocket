@@ -33,9 +33,8 @@ A aplicação é dividida em duas partes:
 
 ## 📂 Estrutura do projeto
 MinicursoWebSocket/
-│
-├── chat-websocket-sertaocomp/ # Frontend (Next.js)
-│
+
+└── chat-websocket-sertaocomp/ # Frontend (Next.js)
 └── websocket-server/ # Backend (Node.js + Socket.io)
 
 ---
